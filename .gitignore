@@ -1,0 +1,9 @@
+# Ignore Spring Boot secrets
+/src/main/resources/application.properties
+
+# Maven/target
+/target/
+
+# IDE files
+*.iml
+.idea/
