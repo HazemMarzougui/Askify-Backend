@@ -78,4 +78,4 @@ Contributions are welcome!
 
 ## 📄 License
 
-This project is open-source and available for learning, experimentation, and extension.
+This project is open-source and available for learning, experimentation, and extension. 
